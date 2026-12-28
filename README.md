@@ -1,4 +1,1 @@
-# reneshot
-
-A new Flutter project.
-# reneshoot
+# its baterbonyaaaa tayymmm
